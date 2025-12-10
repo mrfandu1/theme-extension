@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "AI Gradient Themes",
+  "version": "2.1",
+  "description": "Beautiful gradient backgrounds and overlay effects for Gemini & ChatGPT - customizable themes with sakura, snowfall, and particle effects",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*",
+    "https://gemini.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Gradient Themes"
+  }
+}

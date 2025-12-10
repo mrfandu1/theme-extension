@@ -1,0 +1,583 @@
+/* ============================================
+   AI GRADIENT THEMES - CLEAN STYLES
+   Supports: ChatGPT & Gemini
+   ============================================ */
+
+/* Animation */
+@keyframes gradientShift {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* ===========================================
+   GRADIENTS - LIGHT THEMES
+   =========================================== */
+
+html.custom-gradient-bg,
+body.custom-gradient-bg {
+    background: linear-gradient(135deg, #ffecd2, #fcb69f, #ffeaa7, #dfe6e9, #a29bfe) !important;
+    background-size: 300% 300% !important;
+    animation: gradientShift 20s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+html.gradient-sunset,
+body.gradient-sunset {
+    background: linear-gradient(135deg, #ee9ca7, #ffdde1, #ffc3a0, #ffafbd) !important;
+    background-size: 300% 300% !important;
+    animation: gradientShift 18s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+html.gradient-lavender,
+body.gradient-lavender {
+    background: linear-gradient(135deg, #e0c3fc, #f5e6ff, #d4b5ff, #c9b1ff) !important;
+    background-size: 300% 300% !important;
+    animation: gradientShift 22s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+html.gradient-rosegold,
+body.gradient-rosegold {
+    background: linear-gradient(135deg, #f5e6d3, #eec0a8, #f7cac9, #f0e4d7) !important;
+    background-size: 300% 300% !important;
+    animation: gradientShift 16s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+/* ===========================================
+   GRADIENTS - DARK THEMES
+   =========================================== */
+
+html.gradient-ocean,
+body.gradient-ocean {
+    background: linear-gradient(135deg, #0c2340, #134e6f, #1a5276, #2874a6, #5dade2) !important;
+    background-size: 300% 300% !important;
+    animation: gradientShift 25s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+html.gradient-aurora,
+body.gradient-aurora {
+    background: linear-gradient(135deg, #0f0c29, #1a472a, #2f9e44, #20c997, #7950f2) !important;
+    background-size: 400% 400% !important;
+    animation: gradientShift 15s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+html.gradient-neon,
+body.gradient-neon {
+    background: linear-gradient(135deg, #0a0a1a, #1a0a2e, #3d1a5c, #7b2cbf, #0891b2) !important;
+    background-size: 400% 400% !important;
+    animation: gradientShift 12s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+html.gradient-midnight,
+body.gradient-midnight {
+    background: linear-gradient(135deg, #0d1117, #161b22, #1a2332, #21262d, #30363d) !important;
+    background-size: 300% 300% !important;
+    animation: gradientShift 30s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+html.gradient-forest,
+body.gradient-forest {
+    background: linear-gradient(135deg, #0d2818, #1a4731, #2d6a4f, #40916c, #52b788) !important;
+    background-size: 300% 300% !important;
+    animation: gradientShift 20s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+html.gradient-fire,
+body.gradient-fire {
+    background: linear-gradient(135deg, #1a0a00, #3d1308, #7c2d12, #c2410c, #ea580c) !important;
+    background-size: 400% 400% !important;
+    animation: gradientShift 14s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+html.gradient-cosmic,
+body.gradient-cosmic {
+    background: linear-gradient(135deg, #0f0a1a, #1a0a2e, #2d1a4a, #4c1d95, #581c87) !important;
+    background-size: 400% 400% !important;
+    animation: gradientShift 18s ease infinite !important;
+    min-height: 100vh !important;
+}
+
+/* ===========================================
+   NUCLEAR TRANSPARENCY - EVERYTHING
+   =========================================== */
+
+html.custom-gradient-bg *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.custom-gradient-bg *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.custom-gradient-bg *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-sunset *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-sunset *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-sunset *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-lavender *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-lavender *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-lavender *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-rosegold *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-rosegold *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-rosegold *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-ocean *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-ocean *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-ocean *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-aurora *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-aurora *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-aurora *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-neon *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-neon *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-neon *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-midnight *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-midnight *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-midnight *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-forest *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-forest *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-forest *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-fire *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-fire *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-fire *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+html.gradient-cosmic *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.gradient-cosmic *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.gradient-cosmic *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.custom-gradient-bg *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.custom-gradient-bg *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.custom-gradient-bg *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-sunset *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-sunset *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-sunset *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-lavender *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-lavender *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-lavender *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-rosegold *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-rosegold *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-rosegold *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-ocean *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-ocean *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-ocean *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-aurora *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-aurora *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-aurora *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-neon *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-neon *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-neon *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-midnight *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-midnight *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-midnight *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-forest *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-forest *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-forest *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-fire *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-fire *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-fire *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.gradient-cosmic *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.gradient-cosmic *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.gradient-cosmic *:not(.ai-effect-container):not(.ai-effect-container *)::after {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    border-color: transparent !important;
+}
+
+/* ===========================================
+   TEXT COLORS - LIGHT THEMES
+   =========================================== */
+
+html.custom-gradient-bg,
+html.custom-gradient-bg *,
+html.gradient-sunset,
+html.gradient-sunset *,
+html.gradient-lavender,
+html.gradient-lavender *,
+html.gradient-rosegold,
+html.gradient-rosegold *,
+body.custom-gradient-bg,
+body.custom-gradient-bg *,
+body.gradient-sunset,
+body.gradient-sunset *,
+body.gradient-lavender,
+body.gradient-lavender *,
+body.gradient-rosegold,
+body.gradient-rosegold * {
+    color: #1a1a1a !important;
+}
+
+/* ===========================================
+   TEXT COLORS - DARK THEMES
+   =========================================== */
+
+html.gradient-ocean,
+html.gradient-ocean *,
+html.gradient-aurora,
+html.gradient-aurora *,
+html.gradient-neon,
+html.gradient-neon *,
+html.gradient-midnight,
+html.gradient-midnight *,
+html.gradient-forest,
+html.gradient-forest *,
+html.gradient-fire,
+html.gradient-fire *,
+html.gradient-cosmic,
+html.gradient-cosmic *,
+body.gradient-ocean,
+body.gradient-ocean *,
+body.gradient-aurora,
+body.gradient-aurora *,
+body.gradient-neon,
+body.gradient-neon *,
+body.gradient-midnight,
+body.gradient-midnight *,
+body.gradient-forest,
+body.gradient-forest *,
+body.gradient-fire,
+body.gradient-fire *,
+body.gradient-cosmic,
+body.gradient-cosmic * {
+    color: #f5f5f5 !important;
+}
+
+/* ===========================================
+   ICONS - LIGHT THEMES
+   =========================================== */
+
+html.custom-gradient-bg svg,
+html.custom-gradient-bg svg *,
+html.gradient-sunset svg,
+html.gradient-sunset svg *,
+html.gradient-lavender svg,
+html.gradient-lavender svg *,
+html.gradient-rosegold svg,
+html.gradient-rosegold svg *,
+body.custom-gradient-bg svg,
+body.custom-gradient-bg svg *,
+body.gradient-sunset svg,
+body.gradient-sunset svg *,
+body.gradient-lavender svg,
+body.gradient-lavender svg *,
+body.gradient-rosegold svg,
+body.gradient-rosegold svg * {
+    fill: #1a1a1a !important;
+    stroke: #1a1a1a !important;
+    color: #1a1a1a !important;
+}
+
+/* ===========================================
+   ICONS - DARK THEMES
+   =========================================== */
+
+html.gradient-ocean svg,
+html.gradient-ocean svg *,
+html.gradient-aurora svg,
+html.gradient-aurora svg *,
+html.gradient-neon svg,
+html.gradient-neon svg *,
+html.gradient-midnight svg,
+html.gradient-midnight svg *,
+html.gradient-forest svg,
+html.gradient-forest svg *,
+html.gradient-fire svg,
+html.gradient-fire svg *,
+html.gradient-cosmic svg,
+html.gradient-cosmic svg *,
+body.gradient-ocean svg,
+body.gradient-ocean svg *,
+body.gradient-aurora svg,
+body.gradient-aurora svg *,
+body.gradient-neon svg,
+body.gradient-neon svg *,
+body.gradient-midnight svg,
+body.gradient-midnight svg *,
+body.gradient-forest svg,
+body.gradient-forest svg *,
+body.gradient-fire svg,
+body.gradient-fire svg *,
+body.gradient-cosmic svg,
+body.gradient-cosmic svg * {
+    fill: #f5f5f5 !important;
+    stroke: #f5f5f5 !important;
+    color: #f5f5f5 !important;
+}
+
+/* ===========================================
+   PRESERVE MEDIA ELEMENTS
+   =========================================== */
+
+html[class*="gradient"] img,
+html[class*="gradient"] video,
+html[class*="gradient"] canvas,
+html[class*="gradient"] picture,
+html.custom-gradient-bg img,
+html.custom-gradient-bg video,
+html.custom-gradient-bg canvas,
+html.custom-gradient-bg picture,
+body[class*="gradient"] img,
+body[class*="gradient"] video,
+body[class*="gradient"] canvas,
+body[class*="gradient"] picture,
+body.custom-gradient-bg img,
+body.custom-gradient-bg video,
+body.custom-gradient-bg canvas,
+body.custom-gradient-bg picture {
+    opacity: 1 !important;
+}
+
+/* ===========================================
+   CODE BLOCKS - SUBTLE BACKGROUND
+   =========================================== */
+
+html.custom-gradient-bg pre,
+html.custom-gradient-bg code,
+html.gradient-sunset pre,
+html.gradient-sunset code,
+html.gradient-lavender pre,
+html.gradient-lavender code,
+html.gradient-rosegold pre,
+html.gradient-rosegold code,
+body.custom-gradient-bg pre,
+body.custom-gradient-bg code,
+body.gradient-sunset pre,
+body.gradient-sunset code,
+body.gradient-lavender pre,
+body.gradient-lavender code,
+body.gradient-rosegold pre,
+body.gradient-rosegold code {
+    background: rgba(0, 0, 0, 0.08) !important;
+    border-radius: 6px !important;
+}
+
+html.gradient-ocean pre,
+html.gradient-ocean code,
+html.gradient-aurora pre,
+html.gradient-aurora code,
+html.gradient-neon pre,
+html.gradient-neon code,
+html.gradient-midnight pre,
+html.gradient-midnight code,
+html.gradient-forest pre,
+html.gradient-forest code,
+html.gradient-fire pre,
+html.gradient-fire code,
+html.gradient-cosmic pre,
+html.gradient-cosmic code,
+body.gradient-ocean pre,
+body.gradient-ocean code,
+body.gradient-aurora pre,
+body.gradient-aurora code,
+body.gradient-neon pre,
+body.gradient-neon code,
+body.gradient-midnight pre,
+body.gradient-midnight code,
+body.gradient-forest pre,
+body.gradient-forest code,
+body.gradient-fire pre,
+body.gradient-fire code,
+body.gradient-cosmic pre,
+body.gradient-cosmic code {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 6px !important;
+}
+
+/* ===========================================
+   SCROLLBARS
+   =========================================== */
+
+html[class*="gradient"]::-webkit-scrollbar,
+html[class*="gradient"] *::-webkit-scrollbar,
+html.custom-gradient-bg::-webkit-scrollbar,
+html.custom-gradient-bg *::-webkit-scrollbar,
+body[class*="gradient"]::-webkit-scrollbar,
+body[class*="gradient"] *::-webkit-scrollbar,
+body.custom-gradient-bg::-webkit-scrollbar,
+body.custom-gradient-bg *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+html[class*="gradient"]::-webkit-scrollbar-track,
+html[class*="gradient"] *::-webkit-scrollbar-track,
+html.custom-gradient-bg::-webkit-scrollbar-track,
+html.custom-gradient-bg *::-webkit-scrollbar-track,
+body[class*="gradient"]::-webkit-scrollbar-track,
+body[class*="gradient"] *::-webkit-scrollbar-track,
+body.custom-gradient-bg::-webkit-scrollbar-track,
+body.custom-gradient-bg *::-webkit-scrollbar-track {
+    background: rgba(128, 128, 128, 0.1);
+}
+
+html[class*="gradient"]::-webkit-scrollbar-thumb,
+html[class*="gradient"] *::-webkit-scrollbar-thumb,
+html.custom-gradient-bg::-webkit-scrollbar-thumb,
+html.custom-gradient-bg *::-webkit-scrollbar-thumb,
+body[class*="gradient"]::-webkit-scrollbar-thumb,
+body[class*="gradient"] *::-webkit-scrollbar-thumb,
+body.custom-gradient-bg::-webkit-scrollbar-thumb,
+body.custom-gradient-bg *::-webkit-scrollbar-thumb {
+    background: rgba(128, 128, 128, 0.3);
+    border-radius: 4px;
+}
+
+/* ===========================================
+   ORB THEMES (Canvas-based particles)
+   =========================================== */
+
+/* Orb theme transparency */
+html.orb-theme *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+html.orb-theme *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+html.orb-theme *:not(.ai-effect-container):not(.ai-effect-container *)::after,
+body.orb-theme *:not(.ai-effect-container):not(.ai-effect-container *):not(.sakura-petal):not(.snowflake):not(.ash-particle):not(.floating-particle),
+body.orb-theme *:not(.ai-effect-container):not(.ai-effect-container *)::before,
+body.orb-theme *:not(.ai-effect-container):not(.ai-effect-container *)::after {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    border-color: transparent !important;
+}
+
+/* Orb theme text color (all orbs are dark, so white text) */
+html.orb-theme,
+html.orb-theme *,
+body.orb-theme,
+body.orb-theme * {
+    color: #f5f5f5 !important;
+}
+
+/* Orb theme icons */
+html.orb-theme svg,
+html.orb-theme svg *,
+body.orb-theme svg,
+body.orb-theme svg * {
+    fill: #f5f5f5 !important;
+    stroke: #f5f5f5 !important;
+    color: #f5f5f5 !important;
+}
+
+/* Orb theme code blocks */
+html.orb-theme pre,
+html.orb-theme code,
+body.orb-theme pre,
+body.orb-theme code {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 6px !important;
+}
+
+/* Orb theme preserve media */
+html.orb-theme img,
+html.orb-theme video,
+body.orb-theme img,
+body.orb-theme video {
+    opacity: 1 !important;
+}
+
+/* Make sure the orb canvas is visible */
+#ai-gradient-orb-canvas {
+    background: transparent !important;
+    opacity: 1 !important;
+}
+
+/* Orb theme scrollbars */
+html.orb-theme::-webkit-scrollbar,
+html.orb-theme *::-webkit-scrollbar,
+body.orb-theme::-webkit-scrollbar,
+body.orb-theme *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+html.orb-theme::-webkit-scrollbar-track,
+html.orb-theme *::-webkit-scrollbar-track,
+body.orb-theme::-webkit-scrollbar-track,
+body.orb-theme *::-webkit-scrollbar-track {
+    background: rgba(128, 128, 128, 0.1);
+}
+
+html.orb-theme::-webkit-scrollbar-thumb,
+html.orb-theme *::-webkit-scrollbar-thumb,
+body.orb-theme::-webkit-scrollbar-thumb,
+body.orb-theme *::-webkit-scrollbar-thumb {
+    background: rgba(128, 128, 128, 0.3);
+    border-radius: 4px;
+}
+
+/* ===========================================
+   EFFECT OVERLAYS - FORCE VISIBILITY
+   These rules MUST come last to override transparency
+   =========================================== */
+
+/* Effect containers - always visible */
+.ai-effect-container,
+div.ai-effect-container,
+body .ai-effect-container,
+html .ai-effect-container,
+[id^="ai-effect-"] {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none !important;
+    z-index: 999999 !important;
+    overflow: hidden !important;
+    background: transparent !important;
+}
+
+/* Sakura Petals - force visible */
+.sakura-petal,
+div.sakura-petal,
+.ai-effect-container .sakura-petal,
+body .sakura-petal {
+    background: linear-gradient(135deg, #ffb7c5, #ffc0cb) !important;
+    border-radius: 100% 0 100% 0 !important;
+    opacity: 0.85 !important;
+    box-shadow: 0 0 8px rgba(255, 183, 197, 0.5) !important;
+    pointer-events: none !important;
+    position: absolute !important;
+}
+
+/* Snowflakes - force visible */
+.snowflake,
+div.snowflake,
+.ai-effect-container .snowflake,
+body .snowflake {
+    background: white !important;
+    background-color: white !important;
+    border-radius: 50% !important;
+    opacity: 0.9 !important;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.8) !important;
+    pointer-events: none !important;
+    position: absolute !important;
+}
+
+/* Ash Particles - force visible */
+.ash-particle,
+div.ash-particle,
+.ai-effect-container .ash-particle,
+body .ash-particle {
+    background: linear-gradient(135deg, #444, #666) !important;
+    border-radius: 40% 60% 50% 50% !important;
+    opacity: 0.6 !important;
+    pointer-events: none !important;
+    position: absolute !important;
+}
+
+/* Floating Particles - force visible */
+.floating-particle,
+div.floating-particle,
+.ai-effect-container .floating-particle,
+body .floating-particle {
+    border-radius: 50% !important;
+    opacity: 0.7 !important;
+    pointer-events: none !important;
+    position: absolute !important;
+}

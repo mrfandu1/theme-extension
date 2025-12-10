@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      width: 320px;
+      padding: 0;
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: #fff;
+    }
+
+    .header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .header h1 {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0 0 6px 0;
+      background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .header .subtitle {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .platform-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      padding: 6px 12px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      font-size: 11px;
+    }
+
+    .platform-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4ade80;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.5;
+      }
+    }
+
+    .content {
+      padding: 16px;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    .section-title {
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: rgba(255, 255, 255, 0.4);
+      margin: 0 0 10px 4px;
+    }
+
+    .gradient-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .gradient-option {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 8px;
+      border: 2px solid transparent;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 11px;
+      font-weight: 500;
+      text-align: center;
+      transition: all 0.3s ease;
+      color: white;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gradient-option::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: inherit;
+      filter: blur(0);
+      transition: filter 0.3s ease;
+    }
+
+    .gradient-option span {
+      position: relative;
+      z-index: 1;
+    }
+
+    .gradient-option:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .gradient-option.active {
+      border-color: #fff;
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3), 0 8px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .gradient-option.active::after {
+      content: '✓';
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      width: 18px;
+      height: 18px;
+      background: #fff;
+      color: #1a1a2e;
+      border-radius: 50%;
+      font-size: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /* Light Gradients */
+    .custom-gradient {
+      background: linear-gradient(135deg, #ffecd2, #fcb69f, #ffeaa7, #a29bfe);
+      color: #1a1a1a;
+      text-shadow: none;
+    }
+
+    .sunset-gradient {
+      background: linear-gradient(135deg, #ee9ca7, #ffdde1, #ffc3a0, #ffafbd);
+    }
+
+    .lavender-gradient {
+      background: linear-gradient(135deg, #e0c3fc, #f5e6ff, #d4b5ff, #c9b1ff);
+      color: #1a1a1a;
+      text-shadow: none;
+    }
+
+    .rosegold-gradient {
+      background: linear-gradient(135deg, #f5e6d3, #eec0a8, #f7cac9, #f0e4d7);
+      color: #1a1a1a;
+      text-shadow: none;
+    }
+
+    /* Dark Gradients */
+    .ocean-gradient {
+      background: linear-gradient(135deg, #0c2340, #134e6f, #1a5276, #2874a6, #5dade2);
+    }
+
+    .aurora-gradient {
+      background: linear-gradient(135deg, #0f0c29, #1a472a, #2f9e44, #20c997, #7950f2);
+    }
+
+    .neon-gradient {
+      background: linear-gradient(135deg, #0a0a1a, #1a0a2e, #3d1a5c, #7b2cbf, #0891b2);
+    }
+
+    .midnight-gradient {
+      background: linear-gradient(135deg, #0d1117, #161b22, #1a2332, #21262d, #30363d);
+    }
+
+    .forest-gradient {
+      background: linear-gradient(135deg, #0d2818, #1a4731, #2d6a4f, #40916c, #52b788);
+    }
+
+    .fire-gradient {
+      background: linear-gradient(135deg, #1a0a00, #3d1308, #7c2d12, #c2410c, #ea580c);
+    }
+
+    .cosmic-gradient {
+      background: linear-gradient(135deg, #0f0a1a, #1a0a2e, #2d1a4a, #4c1d95, #581c87);
+    }
+
+    /* Orb Gradients - Preview only (actual animation is canvas-based) */
+    .orb-neon-gradient {
+      background: linear-gradient(135deg, #050505, #1a0a2e, #3b82f6, #8b5cf6, #f43f5e);
+      position: relative;
+    }
+
+    .orb-ocean-gradient {
+      background: linear-gradient(135deg, #050510, #0c4a6e, #0ea5e9, #06b6d4, #22d3d3);
+    }
+
+    .orb-sunset-gradient {
+      background: linear-gradient(135deg, #0a0505, #7c2d12, #ea580c, #f97316, #fbbf24);
+    }
+
+    .orb-aurora-gradient {
+      background: linear-gradient(135deg, #050510, #064e3b, #10b981, #34d399, #a78bfa);
+    }
+
+    /* Effects Section */
+    .effects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .effect-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .effect-toggle:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .effect-toggle.active {
+      background: rgba(102, 126, 234, 0.2);
+      border-color: rgba(102, 126, 234, 0.5);
+    }
+
+    .effect-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .effect-icon {
+      font-size: 16px;
+    }
+
+    .effect-name {
+      font-size: 11px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .effect-indicator {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .effect-toggle.active .effect-indicator {
+      background: #4ade80;
+      box-shadow: 0 0 8px rgba(74, 222, 128, 0.5);
+    }
+
+    /* Toggle Section */
+    .toggle-section {
+      margin-top: 8px;
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .toggle-header h3 {
+      margin: 0 0 4px 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .toggle-header p {
+      margin: 0 0 10px 0;
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .toggle-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 44px;
+      height: 24px;
+    }
+
+    .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .toggle-slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(255, 255, 255, 0.2);
+      transition: 0.3s;
+      border-radius: 24px;
+    }
+
+    .toggle-slider:before {
+      position: absolute;
+      content: "";
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: 0.3s;
+      border-radius: 50%;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    input:checked+.toggle-slider {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+
+    input:checked+.toggle-slider:before {
+      transform: translateX(20px);
+    }
+
+    .toggle-label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.8);
+      font-weight: 500;
+    }
+
+    .status {
+      text-align: center;
+      margin-top: 12px;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-5px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .status.success {
+      background: rgba(74, 222, 128, 0.2);
+      color: #4ade80;
+      border: 1px solid rgba(74, 222, 128, 0.3);
+    }
+
+    .status.error {
+      background: rgba(248, 113, 113, 0.2);
+      color: #f87171;
+      border: 1px solid rgba(248, 113, 113, 0.3);
+    }
+
+    /* Scrollbar styling */
+    .content::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .content::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 3px;
+    }
+
+    .content::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 3px;
+    }
+
+    .content::-webkit-scrollbar-thumb:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <h1>AI Gradient Themes</h1>
+    <div class="subtitle">Beautiful backgrounds for your AI conversations</div>
+    <div class="platform-indicator">
+      <span class="platform-dot"></span>
+      <span id="platformName">Detecting...</span>
+    </div>
+  </div>
+
+  <div class="content">
+    <!-- Light Themes -->
+    <div class="section-title">☀️ Light Themes</div>
+    <div class="gradient-grid">
+      <button class="gradient-option custom-gradient" data-gradient="custom-gradient-bg">
+        <span>Custom Radial</span>
+      </button>
+      <button class="gradient-option sunset-gradient" data-gradient="gradient-sunset">
+        <span>Sunset</span>
+      </button>
+      <button class="gradient-option lavender-gradient" data-gradient="gradient-lavender">
+        <span>Lavender</span>
+      </button>
+      <button class="gradient-option rosegold-gradient" data-gradient="gradient-rosegold">
+        <span>Rose Gold</span>
+      </button>
+    </div>
+
+    <!-- Dark Themes -->
+    <div class="section-title">🌙 Dark Themes</div>
+    <div class="gradient-grid">
+      <button class="gradient-option ocean-gradient" data-gradient="gradient-ocean">
+        <span>Ocean</span>
+      </button>
+      <button class="gradient-option aurora-gradient" data-gradient="gradient-aurora">
+        <span>Aurora</span>
+      </button>
+      <button class="gradient-option neon-gradient" data-gradient="gradient-neon">
+        <span>Neon Glow</span>
+      </button>
+      <button class="gradient-option midnight-gradient" data-gradient="gradient-midnight">
+        <span>Midnight</span>
+      </button>
+      <button class="gradient-option forest-gradient" data-gradient="gradient-forest">
+        <span>Forest</span>
+      </button>
+      <button class="gradient-option fire-gradient" data-gradient="gradient-fire">
+        <span>Fire</span>
+      </button>
+      <button class="gradient-option cosmic-gradient" data-gradient="gradient-cosmic">
+        <span>Cosmic</span>
+      </button>
+    </div>
+
+    <!-- Orbs Themes (Canvas-based flowing particles) -->
+    <div class="section-title">✨ Orbs (Flowing Particles)</div>
+    <div class="gradient-grid">
+      <button class="gradient-option orb-neon-gradient" data-gradient="orb-neon">
+        <span>Neon Orbs</span>
+      </button>
+      <button class="gradient-option orb-ocean-gradient" data-gradient="orb-ocean">
+        <span>Ocean Orbs</span>
+      </button>
+      <button class="gradient-option orb-sunset-gradient" data-gradient="orb-sunset">
+        <span>Sunset Orbs</span>
+      </button>
+      <button class="gradient-option orb-aurora-gradient" data-gradient="orb-aurora">
+        <span>Aurora Orbs</span>
+      </button>
+    </div>
+
+    <!-- Effects Section (Overlay on any theme) -->
+    <div class="section-title">🎭 Effects (Overlay)</div>
+    <div class="effects-grid">
+      <div class="effect-toggle" data-effect="sakura">
+        <div class="effect-info">
+          <span class="effect-icon">🌸</span>
+          <span class="effect-name">Sakura</span>
+        </div>
+        <div class="effect-indicator"></div>
+      </div>
+      <div class="effect-toggle" data-effect="snowfall">
+        <div class="effect-info">
+          <span class="effect-icon">❄️</span>
+          <span class="effect-name">Snowfall</span>
+        </div>
+        <div class="effect-indicator"></div>
+      </div>
+      <div class="effect-toggle" data-effect="ashes">
+        <div class="effect-info">
+          <span class="effect-icon">🔥</span>
+          <span class="effect-name">Ashes</span>
+        </div>
+        <div class="effect-indicator"></div>
+      </div>
+      <div class="effect-toggle" data-effect="particles">
+        <div class="effect-info">
+          <span class="effect-icon">✨</span>
+          <span class="effect-name">Particles</span>
+        </div>
+        <div class="effect-indicator"></div>
+      </div>
+    </div>
+
+
+
+    <div id="status" class="status" style="display: none;"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
